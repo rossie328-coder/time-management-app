@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">TieniIlTempo</string>
+    <string name="sign_up_title">Sign-up</string>
+    <string name="signup_button_text">Sign-up</string>
+    <string name="email_text">Email</string>
+    <string name="password_text">Password</string>
+    <string name="login_title">Log-in</string>
+    <string name="login_to_signup_button_text">Sign-up</string>
+    <string name="signup_advice">Don\'t have an account yet?</string>
+    <string name="login_button_text">Login</string>
+    <string name="setting_title">Choose the role</string>
+    <string name="caregiver">Caregiver</string>
+    <string name="user">User</string>
+    <string name="selection_button_text">Choose</string>
+    <string name="role_text">Choose the role</string>
+    <string name="caregiver_text">caregiver</string>
+    <string name="user_text">user</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="activity_fragment_title">Activity</string>
+    <string name="activity_creation">Crea una nuova attività</string>
+    <string name="activity_creation_inside">Crea</string>
+    <string name="activity_title">Titolo attività</string>
+    <string name="activity_description">Aggiungi descrizione</string>
+    <string name="sub_activity_addition">Aggiungi sotto-attività</string>
+    <!--user selection fragment-->
+    <string name="activity_user_selection">Scegli utente</string>
+    <string name="activity_confirmation">Conferma</string>
+    <string name="ongoing_activities">Attività in corso</string>
+    <string name="activity_user_fragment_title">Sezione utenti seguiti</string>
+    <string name="activity_followed_users">Utenti attualmente seguiti</string>
+    <!--chat fragment-->
+    <string name="hello_blank_fragment">Hello</string>
+    <string name="user_activity_time_expected">Tempo previsto</string>
+    <string name="internalUserActivityState">Stato</string>
+    <string name="internalUserActivitySubActivities">Sotto-attività</string>
+    <string name="internalUserActivityButton">Premi al completamento</string>
+
+</resources>

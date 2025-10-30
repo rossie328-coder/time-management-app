@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353866491211",
+    "project_id": "project-a7ed2",
+    "storage_bucket": "project-a7ed2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353866491211:android:bde30aa6de000f5b4134ce",
+        "android_client_info": {
+          "package_name": "com.example.tieniiltempo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJSQmjudgCMShbHy4VFlJMscHKmscpmEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
